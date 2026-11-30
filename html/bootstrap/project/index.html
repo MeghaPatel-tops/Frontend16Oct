@@ -7,6 +7,22 @@
     <title>Coffee Brew</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+        <style>
+            .about-list li::marker{
+                content: '✔';
+                color: orangered;
+                
+            }
+            .about-list li{
+                color: orangered;
+                padding: 10px 0px;
+                
+            }
+            .about-list{
+                list-style-position: outside !important;
+            }
+        </style>
 
 </head>
 
@@ -16,62 +32,174 @@
         <nav class="navbar navbar-expand-lg bg-transparent position-absolute z-1 w-100 ">
             <div class="container">
                 <a class="navbar-brand fs-1 text-white" href="#">Coffee Brew</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll"
-                    aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false"
+                    aria-label="Toggle navigation">
+
                     <span class="navbar-toggler-icon"></span>
+
                 </button>
                 <div class="collapse navbar-collapse" id="navbarScroll">
-                    <ul class="navbar-nav ms-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+
+                    <ul class="navbar-nav ms-auto">
+
                         <li class="nav-item mx-4">
-                            <a class="nav-link active text-white fs-5" aria-current="page" href="#">Home</a>
+                            <a class="nav-link text-white fs-5" href="#">Home</a>
                         </li>
-                       <li class="nav-item mx-4">
-                            <a class="nav-link active text-white fs-5" aria-current="page" href="#">About</a>
-                        </li>
+
                         <li class="nav-item mx-4">
-                            <a class="nav-link active text-white fs-5" aria-current="page" href="#">Services</a>
+                            <a class="nav-link text-white fs-5" href="#">About</a>
                         </li>
+
+                        <li class="nav-item mx-4">
+                            <a class="nav-link text-white fs-5" href="#">Services</a>
+                        </li>
+
                         <li class="nav-item dropdown">
-                            <a class="nav-link text-white fs-5 dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                                aria-expanded="false">
+                            <a class="nav-link text-white fs-5 dropdown-toggle" href="#" role="button"
+                                data-bs-toggle="dropdown">
                                 Coffee
                             </a>
+
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item " href="#">Action</a></li>
-                                <li><a class="dropdown-item " href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider ">
-                                </li>
-                                <li><a class="dropdown-item " href="#">Something else here</a></li>
+                                <li><a class="dropdown-item" href="#">Coffee 1</a></li>
+                                <li><a class="dropdown-item" href="#">Coffee 2</a></li>
                             </ul>
                         </li>
-                       
+
                     </ul>
-                    
+
                 </div>
             </div>
         </nav>
         <!-- Navbar Over -->
-        
-        <div id="carouselExampleAutoplaying" class="carousel slide position-absolute z-0">
+
+        <div id="carouselExampleAutoplaying" class="carousel slide  z-0">
             <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img src="Images/carousel1.jpg" class="d-block w-100" alt="...">
-                    <h1>Here</h1>
+                <div class="carousel-item active position-relative">
+                    <img src="Images/carousel1.jpg" class="d-block w-100 h-100" alt="Coffee">
+
+                    <div class="hero-text position-absolute top-0 start-0 w-100 h-100 
+                d-flex flex-column justify-content-center align-items-center text-white">
+
+                        <p style="color: orangered; font-size:3vw; font-weight: bolder;">We Have Been Serving</p>
+                        <h1 style="font-size: 5vw;font-weight: bolder;">COFFEE</h1>
+                        <p style="color: orangered; font-size:3vw; font-weight: bolder;">Since 1950</p>
+                    </div>
                 </div>
-                <div class="carousel-item">
-                    <img src="Images/carousel-2.jpg" class="d-block w-100" alt="...">
+                <div class="carousel-item  position-relative">
+                    <img src="Images/carousel-2.jpg" class="d-block w-100 h-100" alt="Coffee">
+
+                    <div class="hero-text position-absolute top-0 start-0 w-100 h-100 
+                d-flex flex-column justify-content-center align-items-center text-white">
+
+                        <p style="color: orangered; font-size:3vw; font-weight: bolder;">We Have Been Serving</p>
+                        <h1 style="font-size: 5vw;font-weight: bolder;">COFFEE</h1>
+                        <p style="color: orangered; font-size:3vw; font-weight: bolder;">Since 1950</p>
+
+                    </div>
                 </div>
 
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="prev">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Previous</span>
             </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="next">
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Next</span>
             </button>
+        </div>
+    </div>
+
+    </div>
+    <div style="background-color: bisque;" class="container-fluid position-static">
+        <div class="container p-5 d-flex flex-column align-items-center">
+           
+            <div class="div-line" style="width: 2px;height: 100px; background-color: orangered;"></div>
+             <h2 style="font-size: 2vw;font-weight: bolder; color: orangered;">COFFEE</h2>
+             <p style="font-size: 4vw;font-weight: bolder; color: rgb(47, 19, 19);">Serving Since 1950</p>
+             <div class="row">
+                <div class="col-xl-4">
+                     <h3 style="font-size: 3vw;font-weight: bolder; color: rgb(47, 19, 19);">Our Story</h3>
+                     <p style="font-size: 1.5vw;font-weight: 600; color: rgb(47, 19, 19);">
+                        Eos kasd eos dolor vero vero, lorem stet diam rebum. Ipsum amet sed vero dolor sea
+                     </p>
+                     <p style="font-size: 1.5vw;font-weight: 600; color: gray;">Takimata sed vero vero no sit sed, justo clita duo no duo amet et, nonumy kasd sed dolor eos diam lorem eirmod. Amet sit amet amet no. Est nonumy sed labore eirmod sit magna. Erat at est justo sit ut. Labor diam sed ipsum et eirmod</p>
+                     <div>
+                        <button style="background-color: rgb(47, 19, 19);color: white;" class="btn">Learn More</button>
+                     </div>
+                </div>
+                <div class="col-xl-4">
+                    <img src="Images/about (1).png" alt="" class="w-100 h-100">
+                </div>
+                   <div class="col-xl-4">
+                     <h3 style="font-size: 3vw;font-weight: bolder; color: rgb(47, 19, 19);">Our Story</h3>
+                     <p style="font-size: 1.5vw;font-weight: 600; color: rgb(47, 19, 19);">
+                        Eos kasd eos dolor vero vero, lorem stet diam rebum. Ipsum amet sed vero dolor sea
+                     </p>
+                    <ul class="about-list">
+                        <li>lorem isupm....</li>
+                        <li>lorem isupm....</li>
+                        <li>lorem isupm....</li>
+                    </ul>
+                     <div>
+                        <button style="background-color: rgb(47, 19, 19);color: white;" class="btn">Learn More</button>
+                     </div>
+                </div>
+             </div>
+        </div>
+         <div class="container p-5 d-flex flex-column align-items-center">
+           
+            <div class="div-line" style="width: 2px;height: 100px; background-color: orangered;"></div>
+             <h2 style="font-size: 2vw;font-weight: bolder; color: orangered;">Our Services</h2>
+             <p style="font-size: 4vw;font-weight: bolder; color: rgb(47, 19, 19);">Fresh & Organic Beans</p>
+             <div class="row">
+                <div class="col-xl-2">
+                    <img src="Images/service-1.jpg" alt="" class="w-100 h-100">
+                </div>
+                <div class="col-xl-4">
+                     <div class="d-flex justify-content-between">
+                        <span style="border-radius: 50%; background-color: orangered; padding: 10px;"><i class="fa-solid fa-truck"></i></span>
+                         <h3>Fastest Door Delivery</h3>
+                     </div>
+                    <p>Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea et et lorem dolor sed est sit invidunt, dolore tempor diam ipsum takima erat tempor</p>
+                </div>
+                <div class="col-xl-2">
+                    <img src="Images/service-2.jpg" alt="" class="w-100 h-100">
+                </div>
+                <div class="col-xl-4">
+                     <div class="d-flex justify-content-between">
+                        <span style="border-radius: 50%; background-color: orangered; padding: 10px;"><i class="fa-solid fa-truck"></i></span>
+                         <h3>Fastest Door Delivery</h3>
+                     </div>
+                    <p>Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea et et lorem dolor sed est sit invidunt, dolore tempor diam ipsum takima erat tempor</p>
+                </div>
+             </div>
+             <div class="row mt-5">
+                <div class="col-xl-2">
+                    <img src="Images/service-1.jpg" alt="" class="w-100 h-100">
+                </div>
+                <div class="col-xl-4">
+                     <div class="d-flex justify-content-between">
+                        <span style="border-radius: 50%; background-color: orangered; padding: 10px;"><i class="fa-solid fa-truck"></i></span>
+                         <h3>Fastest Door Delivery</h3>
+                     </div>
+                    <p>Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea et et lorem dolor sed est sit invidunt, dolore tempor diam ipsum takima erat tempor</p>
+                </div>
+                <div class="col-xl-2">
+                    <img src="Images/service-2.jpg" alt="" class="w-100 h-100">
+                </div>
+                <div class="col-xl-4">
+                     <div class="d-flex justify-content-between">
+                        <span style="border-radius: 50%; background-color: orangered; padding: 10px;"><i class="fa-solid fa-truck"></i></span>
+                         <h3>Fastest Door Delivery</h3>
+                     </div>
+                    <p>Sit lorem ipsum et diam elitr est dolor sed duo. Guberg sea et et lorem dolor sed est sit invidunt, dolore tempor diam ipsum takima erat tempor</p>
+                </div>
+             </div>
         </div>
     </div>
 
