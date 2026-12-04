@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body>
+    <p>
+        Software, Hardware,Da,Ds
+    </p>
+    <button onclick="checkAge()">Check Age Validity for Enquiry</button>
+    <button onclick="inquiryForm()">Enquiry Here</button>
+    <p></p>
+    <p></p>
+    <p></p>
+    <script>
+        function inquiryForm(){
+
+            let subject= prompt("Enter Subject");
+            subject= subject.toLowerCase();
+            let str="";
+            if(subject=="software"){
+                str=`
+                <p>Full Stack</p>
+                <p>Backend Development</p>
+                <p>Mern Stack</p>`
+            }
+            else if(subject == "hardware"){
+                 str=`
+                <p>A+</p>
+                <p>N+</p>
+                  `
+            }      
+            else if(subject=="da/ds"){
+                 str=`
+                <p>Ai/ml </p>
+                <p>Python</p>
+                <p>Sql</p>`
+            }
+            else{
+                 str=`
+                <p>Enter Valid choice</p>
+                `
+            }   
+            document.write(str) 
+        }
+
+        function checkAge(){
+            let age = prompt("Enter Your Age");
+            let msg=age >= 15 ?"Eligible For Enquiry":"Not Eligible For Enquiry";
+            alert(msg)
+        }
+        
+    </script>
+</body>
+</html>
