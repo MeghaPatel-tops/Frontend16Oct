@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <script>
+        let m=100;//global;
+        //function with parameter
+        function add(x,y){
+            console.log(`Addition of ${x} and ${y}= ${x+y}`);
+        }
+
+        add(12,56);
+        //function returning value
+        function SquareFind(num){
+            return num*num
+        } 
+        let s=SquareFind(12);
+        console.log(s)
+
+        //varible in function
+        function test(){
+            console.log(m);
+            let msg="hello";//local
+        }
+
+        test(); //console.log(msg);
+
+        //default parameter
+        function findTotal(a,b,c=0){
+             let t= a+b+c;
+             console.log(t);
+             
+        }
+        findTotal(1,2,3);
+        findTotal(12,34);
+
+        //function expression
+        let helloSay = function(){
+            console.log("Hello function")
+        }
+
+        console.log(typeof(helloSay));
+        console.log(helloSay)
+        helloSay()
+
+        //arrow function
+        let mul = (a,b)=>{
+             console.log(`Mul of ${a} and ${b}= ${a*b}`);
+        }
+
+        mul(12,3);
+
+        //callback function
+        function FindEvenOdd(cb1,cb2){
+             let num = + prompt("Enter num");
+             if(num%2==0){
+                cb1()
+             }
+             else{
+                cb2()
+             }
+        }
+        FindEvenOdd(Even,Odd);
+        function Even(){
+            console.log("num is even")
+        }
+        function Odd(){
+            console.log("num is odd")
+        }
+        
+
+    </script>
+    
+</body>
+</html>
