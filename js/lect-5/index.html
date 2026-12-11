@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <fieldset>
+        <p id="para1">Welcome To app</p>
+        <button onclick="changeContent()">Change Content</button>
+
+        <img src="f1.jpeg" alt="" id="img1">
+    </fieldset>
+
+    <script>
+        function changeContent(){
+            // document.getElementById('para1').textContent="Welcome To Js Tutorials";
+            document.getElementById('para1').innerHTML="Welcome To App:<strong>Megha</strong>"
+
+            //set attribute
+            let img1= document.getElementById('img1');
+            img1.setAttribute('src','f2.jpeg')
+        }
+    </script>
+</body>
+</html>
