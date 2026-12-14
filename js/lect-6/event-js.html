@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="parent">
+        <button id="child">Click</button>
+    </div>
+
+    <h2>
+        List
+    </h2>
+    <ul id="listMenu">
+        <li>List-Item-1</li>
+        <li>List-Item-2</li>
+        <li>List-Item-3</li>
+        <li>List-Item-4</li>
+        <li>List-Item-5</li>
+    </ul>
+
+    <script>
+         document.getElementById('parent').addEventListener('click',function(){
+             console.log('parent element event Occure');
+        })
+        document.getElementById('child').addEventListener('click',function(event){
+             console.log('Child element event Occure');
+              event.stopPropagation();
+        })
+
+        let listArray = document.getElementById('listMenu');
+
+        listArray.addEventListener('click',function(event){
+                if(event.target.tagName=="LI"){
+                    console.log(event.target.innerText)
+                }
+        })
+    </script>
+</body>
+</html>
