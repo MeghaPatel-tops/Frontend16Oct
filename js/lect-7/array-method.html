@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let fruits=['apple','banana','kiwi'];
+        console.log(fruits);
+
+        //delete element inbetween
+        fruits.splice(1,1);
+         console.log(fruits);
+
+         //add element inbetween
+        fruits.splice(1,0,"mongo");
+         console.log(fruits); 
+
+        //update array
+        fruits.splice(1,1,"watermallon");
+         console.log(fruits); 
+
+        let numArray =[12,34,56,56,78,90,89,76,65];
+        console.log(numArray.slice(3,6));
+
+        let newArray = [1,2].concat([3,4]);
+        console.log(newArray);
+
+        //Foreach loop
+        fruits.forEach((item,i)=>{
+            console.log(`iteration=${i} = ${item.toUpperCase()}`);
+            
+        })
+
+        console.log(fruits.indexOf("kiwi"));
+        console.log(fruits.includes("kiwi"));
+
+        const products = [
+    {
+        id: 1,
+        pname: "Laptop",
+        price: 55000,
+        qty: 10,
+        category: "Electronics"
+    },
+    {
+        id: 2,
+        pname: "Mobile",
+        price: 15000,
+        qty: 25,
+        category: "Electronics"
+    },
+    {
+        id: 3,
+        pname: "T-Shirt",
+        price: 500,
+        qty: 50,
+        category: "Clothing"
+    },
+    {
+        id: 4,
+        pname: "Jeans",
+        price: 1200,
+        qty: 30,
+        category: "Clothing"
+    },
+    {
+        id: 5,
+        pname: "Shoes",
+        price: 2000,
+        qty: 20,
+        category: "Footwear"
+    },
+    {
+        id: 6,
+        pname: "Watch",
+        price: 3000,
+        qty: 15,
+        category: "Accessories"
+    },
+    {
+        id: 7,
+        pname: "Headphones",
+        price: 1800,
+        qty: 40,
+        category: "Electronics"
+    },
+    {
+        id: 8,
+        pname: "Backpack",
+        price: 900,
+        qty: 35,
+        category: "Accessories"
+    },
+    {
+        id: 9,
+        pname: "Rice",
+        price: 600,
+        qty: 100,
+        category: "Grocery"
+    },
+    {
+        id: 10,
+        pname: "Chocolate",
+        price: 100,
+        qty: 80,
+        category: "Grocery"
+    }
+];
+
+    let findArray= products.find((item,i)=>{
+        if(item.category=="Grocery"){
+            return item;
+        }
+    })
+    console.log(findArray);
+
+    let filterArray =  products.filter((item,i)=>{
+        if(item.category=="Grocery"){
+            return item;
+        }
+    })
+    console.log(filterArray);
+
+    let salary = [12000,23000,34000,4500];
+    let newSalary = salary.map((item)=>{
+        item = item + (item*0.1);
+        return item
+    })
+
+    console.log(newSalary);
+
+    let n1 = [1,2,3,11,12,22,4,33,44];
+    n1.sort(compare);
+    console.log(n1);
+
+    function compare(a,b){
+       if (a > b) return 1; // if the first value is greater than the second
+  if (a == b) return 0; // if values are equal
+  if (a < b) return -1; // if the first value is less than the second
+    }
+
+    let hobby=['music','sports','dance'];
+    let hstr= hobby.join("-");
+    console.log(hstr);
+    console.log(hstr.split("-"));
+
+    let total = salary.reduce((sum,item)=>{
+        sum+=item;
+        return sum
+    },0)
+    console.log("Total:",total);
+    
+    
+    
+    
+    
+    
+
+
+    
+        
+        
+          
+        
+
+    </script>
+</body>
+</html>
