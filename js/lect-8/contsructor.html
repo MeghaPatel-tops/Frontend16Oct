@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function Product(pname,price,qty){
+           this.pname=pname;
+           this.price=price;
+           this.qty=qty
+        }
+
+        let p1 = new Product("Laptop",210000,12);
+        console.log(p1);
+
+        let p2= new Product("Mouse",1233,1)
+        console.log(p2);
+
+        let user={address:{street:"hanuman sheri"}};
+        console.log(user.address ? user.address.street:"Surat");
+
+        console.log(user && user.address && user.address.street);
+        
+        
+        
+        
+    </script>
+</body>
+</html>

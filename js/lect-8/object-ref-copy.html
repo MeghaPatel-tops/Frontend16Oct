@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+         let user = {
+            name:"john",
+            email:"j@test.com",
+
+            printUser:function(){
+                console.log(this.name);
+                console.log(this.email); 
+            }
+        }
+
+        let u1 = user;
+        u1['address']="101 main street";
+        console.log(user);
+
+        console.log(u1==user);
+        console.log(u1===user);
+
+        let u2 ={};
+        // for(key in user){
+        //     u2[key]=user[key]
+        // }
+        Object.assign(u2,user)
+        console.log(u2);
+
+        console.log(u2==user);
+        console.log(u2===user);
+
+        user.printUser()
+        
+        
+        
+    </script>
+</body>
+</html>

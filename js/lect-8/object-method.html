@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let user = {
+            name:"john",
+            email:"j@test.com"
+        }
+        console.log(user.name);
+        user['contact']="90909090"
+        console.log(user);
+
+        delete user.contact
+        console.log(user);
+
+        user.name="abc"
+        console.log(user);
+
+        console.log("name" in user);
+
+        for(key in user){
+            console.log(`${key}=${user[key]}`);
+            
+        }
+
+        console.log(Object.keys(user));
+         console.log(Object.values(user));
+          console.log(Object.entries(user));
+        
+          //destrcutring of array & object
+        // let username= user.name;
+        // let email = user.email;
+        let {name,email}=user
+
+        console.log(name);
+        console.log(email);
+
+        let fullname = "Megha Denish Patel";
+
+        let fArray = fullname.split(" ");
+        console.log(fArray);
+
+        let [fname,mname,sname]=fArray
+
+        console.log(fname);
+         console.log(mname);
+          console.log(sname);
+        
+        
+        
+        
+        
+        
+
+
+        
+        
+    </script>
+</body>
+</html>
