@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+</head>
+<body>
+    
+<div class="container mt-5">
+    <div class="card shadow p-4">
+        <h3 class="mb-4">Add Product</h3>
+
+        <form id="frm1" method="post">
+            <div class="row">
+
+                <!-- Product Name -->
+                <div class="col-md-4">
+                    <label class="form-label">Product Name</label>
+                    <input type="text" class="form-control"
+                        placeholder="Enter product name" name="pname" onchange="handleChange(event)" >
+                </div>
+
+                <!-- Price -->
+                <div class="col-md-4">
+                    <label class="form-label">Price</label>
+                    <input type="number" class="form-control"
+                        placeholder="Enter price" name="price" onchange="handleChange(event)">
+                </div>
+
+                <!-- Quantity -->
+                <div class="col-md-4">
+                    <label class="form-label">Quantity</label>
+                    <input type="number" class="form-control"
+                        placeholder="Enter quantity" name="qty" onchange="handleChange(event)">
+                </div>
+
+            </div>
+
+            <div class="mt-4">
+                <button type="submit" class="btn btn-primary">
+                    Submit Product
+                </button>
+                <button type="reset" class="btn btn-secondary">
+                    Reset
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+
+<script>
+    let product ={};
+    function handleChange(event){
+        let {name,value}=event.target
+        product = {
+            ...product,//pname:"dress"
+            [name]:value
+        }
+    }
+    document.getElementById('frm1').addEventListener('submit',function(event){
+        event.preventDefault();
+        console.log(product);
+        
+    })
+</script>
+
+</body>
+</html>

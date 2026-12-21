@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        let User={
+            name:"abc",
+            email:"abc@test.com"
+        }
+        console.log(User);
+        
+        let jsonStr= JSON.stringify(User)
+        console.log(jsonStr);
+
+        let jsonObj = JSON.parse(jsonStr)
+        console.log(jsonObj);
+        
+        
+    </script>
+</body>
+</html>

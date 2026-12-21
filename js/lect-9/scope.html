@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function test(){
+            //let and const have block scope
+            //var have function scope
+            if(1){
+                let msg="hello";
+                var x=190;
+                console.log(msg);
+            }
+            console.log(x);
+            
+             
+        }
+       test();
+
+
+       //Nested function
+
+       function Outer(){
+            let count=100;
+            return function Inner(){
+                count++;
+                console.log(count)
+            }
+       }
+
+       let OutFunc= Outer();
+       
+       console.log(OutFunc);
+
+       OutFunc()
+       
+       
+
+       
+       
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 600px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #timer{
+            padding: 100px 50px;
+            background-color: black;
+            color: white;
+            font-size: 3em;
+        }
+    </style>
+</head>
+<body>
+    <div id="timer">
+
+    </div>
+
+    <script>
+       function TimeGen(){
+         let now = new Date();
+       
+
+        let CTime = `${now.getFullYear()}:${now.getMonth()+1}:${now.getDate()}  ${now.getHours()}-${now.getMinutes()}-${now.getSeconds()}`
+        console.log(CTime);
+        document.getElementById('timer').textContent=CTime
+       }
+
+       setInterval(TimeGen,1000)
+        
+        
+    </script>
+</body>
+</html>

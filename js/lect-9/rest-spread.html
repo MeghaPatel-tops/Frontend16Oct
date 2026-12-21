@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function SumAll(...rest){
+            let sum=0;
+            for(i=0;i<rest.length;i++){
+                sum+=rest[i]
+            }
+            console.log(sum);
+            
+        }
+       SumAll(1,2,3);
+       SumAll(1,2,3,4)
+
+       let price = [12,34,56];//array ko list me convert
+       let maxVal = Math.max(...price);
+       console.log(maxVal);
+
+       let a1 = [1,2,3,4];
+
+       let a2 = [11,23,34, ...a1];
+       console.log(a2);
+       
+       
+        
+    </script>
+</body>
+</html>

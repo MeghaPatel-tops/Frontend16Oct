@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Loader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="loader" id="loader"></div>
+    <h3 id="loadertext">Loading...</h3>
+
+
+
+    <div class="hero-text" id="hero">
+        <h1>Welcome To app</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Animi minima magni odio molestias ipsam a? Deleniti quis quo, minima mollitia repudiandae ipsa quia! Ea nulla tempore repudiandae dolores consectetur incidunt?</p>
+    </div>
+
+    <script>
+        setTimeout(()=>{
+            document.getElementById('loader').style.display="none";
+            document.getElementById('loadertext').style.display="none";
+             document.getElementById('hero').style.display="block";
+        },2000)
+    </script>
+
+</body>
+</html>
