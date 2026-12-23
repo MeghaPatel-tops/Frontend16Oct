@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        class User{
+            static appname="Tops app"
+            constructor(name,email){
+                this.name=name;
+                this.email=email
+            }
+
+              get name() {
+                    return this._name;
+                }
+
+            set name(value){
+                this._name= value.toUpperCase()
+            }
+
+            UserReg(){
+                console.log(`
+                    Username=${this.name}
+                    Emai:${this.email}
+                    appname:${User.appname}
+                `);
+                
+            }
+        }
+        
+        let u1 = new User("uday","uday@gmail.com");
+        u1.UserReg();
+
+        let u2= new User("krunal","krunal@test.com");
+        u2.UserReg();
+    </script>
+</body>
+</html>

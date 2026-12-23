@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        let  product = {
+            pid:101,
+            pname:"Laptop",
+            price:200000
+        }
+
+        function addToCart(user,qty){
+            console.log(
+                `
+                username=${user}
+                productname=${this.pname}
+                price=${this.price}
+                qty=${qty}
+                subtotal=${qty*this.price}
+                `
+            );
+            
+        }
+
+        addToCart.call(product,"sonali",2)
+        addToCart.apply(product,["sonali",3])
+
+        let newFun =  addToCart.bind(product,"sonali",2);
+        newFun()
+    </script>
+</body>
+</html>

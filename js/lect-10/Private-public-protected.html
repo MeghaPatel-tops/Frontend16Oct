@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <script>
+        class Maths{
+            #pData=120
+            constructor(x){
+                this._x=x
+            }
+
+            get x(){
+                return this._x
+            }
+            // set _x(value){
+            //     this._x=x
+            // }
+           
+        }
+
+        let m1 = new Maths(12);
+        m1.x=300;
+        console.log(m1._x);
+        //console.log(m1.#pData);
+        
+        
+    </script>
+    
+</body>
+</html>

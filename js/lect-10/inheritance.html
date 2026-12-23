@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Account{
+            constructor(holder,accno,email,bal){
+                this.holder=holder;
+                this.accno=accno;
+                this.email=email;
+                this.bal=bal;
+            }
+            printPassbook(){
+                    console.log(`
+                     holder=${this.holder};
+                      accno=${this.accno};
+                       email=${this.email};
+                        bal=${this.bal}
+                    `)
+            }
+        }
+        class Saving extends Account{
+            constructor(per,holder,accno,email,bal){
+                super(holder,accno,email,bal)
+                this.per=per
+            }
+
+            calculateIntrest(){
+                this.bal= this.bal + ((this.bal*this.per))
+                console.log(this.bal);
+                
+            }
+        }
+
+        let s1= new Saving(0.02,"sonali","20001000012","sonali@test.com",10000);
+        s1.printPassbook();
+        s1.calculateIntrest();
+
+    </script>
+</body>
+</html>
