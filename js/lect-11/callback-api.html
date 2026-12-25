@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+
+<body class="bg-light">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">MyShop</a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse"
+            data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Header -->
+<div class="container mt-4">
+    <div class="text-center mb-4">
+        <h2 class="fw-bold">Our Products</h2>
+        <p class="text-muted">Explore our latest collection</p>
+    </div>
+
+    <!-- Search and Filter -->
+    <div class="row mb-4">
+
+        <div class="col-md-6 mb-2">
+            <input type="text" class="form-control"
+                placeholder="Search products...">
+        </div>
+
+        <div class="col-md-3 mb-2">
+            <select class="form-select">
+                <option>All Categories</option>
+                <option>Electronics</option>
+                <option>Clothing</option>
+                <option>Accessories</option>
+            </select>
+        </div>
+
+        <div class="col-md-3 mb-2">
+            <select class="form-select">
+                <option>Sort By</option>
+                <option>Price Low to High</option>
+                <option>Price High to Low</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- Product Cards -->
+    <div class="row g-4" id="productdata">
+
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+    <p class="mb-0">© 2026 MyShop. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+    <script>
+        function getProduct(cb) {
+           
+            fetch('https://fakestoreapi.com/products')
+                .then(response => response.json())
+                .then(data => cb(data));
+        }
+
+        function printProduct(products){
+            let str=""
+            products.forEach((index)=>{
+                str+=`
+                 <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="card h-100 shadow-sm">
+                <img src="${index.image}"
+                    class="card-img-top" alt="Smartphone" height="250px">
+
+                <div class="card-body">
+                    <span class="badge bg-primary">${index.category}</span>
+                    <h5 class="card-title mt-2">${index.title.slice(0,11)}</h5>
+                    <p class="card-text text-muted">
+                        ${index.description.slice(0,20)}
+                    </p>
+                    <h5 class="text-success">${index.price}</h5>
+                   
+                    <button class="btn btn-primary w-100">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+                
+                `
+            })
+            console.log(str);
+            document.getElementById('productdata').innerHTML=str
+            
+        }
+
+        getProduct(printProduct)
+    </script>
+</body>
+
+</html>

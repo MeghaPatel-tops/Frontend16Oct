@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+        function LoadScript(cb){
+            let Js1= document.createElement('script');
+            Js1.setAttribute('src','script.js');
+            document.head.append(Js1)
+            Js1.onload=()=>{
+                cb();
+            }
+        }
+
+        LoadScript(()=>{
+            test();
+        });
+       
+    </script>
+</body>
+</html>
